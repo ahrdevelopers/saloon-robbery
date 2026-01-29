@@ -1,0 +1,41 @@
+
+preloader.png
+size: 4096,2048
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+back
+  rotate: false
+  xy: 4, 204
+  size: 1444, 1688
+  orig: 1444, 1688
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 1456, 1562
+  size: 1069, 156
+  orig: 1069, 156
+  offset: 0, 0
+  index: -1
+loading
+  rotate: false
+  xy: 1456, 1726
+  size: 1130, 166
+  orig: 1130, 166
+  offset: 0, 0
+  index: -1
+progress
+  rotate: false
+  xy: 4, 4
+  size: 1156, 192
+  orig: 1156, 192
+  offset: 0, 0
+  index: -1
+tap
+  rotate: false
+  xy: 2594, 1736
+  size: 1069, 156
+  orig: 1069, 156
+  offset: 0, 0
+  index: -1

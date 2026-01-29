@@ -1,0 +1,348 @@
+
+models.png
+size: 4096,4096
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Back
+  rotate: false
+  xy: 4, 924
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+Bochka01
+  rotate: false
+  xy: 4, 404
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Boss
+  rotate: false
+  xy: 524, 404
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+BossHat01
+  rotate: false
+  xy: 4, 4
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Door
+  rotate: false
+  xy: 4, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Door01
+  rotate: false
+  xy: 268, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Doski
+  rotate: false
+  xy: 532, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Dtolb01
+  rotate: false
+  xy: 1036, 924
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+Fundament01
+  rotate: false
+  xy: 1044, 404
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Gun01
+  rotate: false
+  xy: 1564, 404
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+HammerHat
+  rotate: false
+  xy: 796, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Heart
+  rotate: false
+  xy: 1060, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+HouseWalls01
+  rotate: false
+  xy: 4, 1956
+  size: 2048, 2048
+  orig: 2048, 2048
+  offset: 0, 0
+  index: -1
+Kolt01
+  rotate: false
+  xy: 3148, 3492
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Kowboy01
+  rotate: false
+  xy: 3148, 2972
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Kowboy02
+  rotate: false
+  xy: 3148, 2452
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Kowboy03
+  rotate: false
+  xy: 3148, 1932
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Kowboy03Hat
+  rotate: false
+  xy: 1324, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Kowboy04
+  rotate: false
+  xy: 3148, 1412
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+KowboyHat01
+  rotate: false
+  xy: 140, 4
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Kozirek01
+  rotate: false
+  xy: 2116, 2980
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+Kozirek02
+  rotate: false
+  xy: 2116, 1948
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+Pushka01
+  rotate: false
+  xy: 3148, 892
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+RPG01
+  rotate: false
+  xy: 1588, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Slitok01
+  rotate: false
+  xy: 1852, 140
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Slitok02
+  rotate: false
+  xy: 3668, 3748
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Stavni06
+  rotate: false
+  xy: 3668, 3484
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Stavni07
+  rotate: false
+  xy: 3668, 3220
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Stavni08
+  rotate: false
+  xy: 3668, 2956
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Stupenki01
+  rotate: false
+  xy: 2116, 372
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Viveska01
+  rotate: false
+  xy: 2636, 372
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Vnutr01
+  rotate: false
+  xy: 276, 4
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Window01_01
+  rotate: false
+  xy: 3668, 2428
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Window01_02
+  rotate: false
+  xy: 3668, 2164
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Window01_03
+  rotate: false
+  xy: 3668, 1900
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Window01_04
+  rotate: false
+  xy: 3668, 1636
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Window05
+  rotate: false
+  xy: 3668, 2692
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Zabor00
+  rotate: false
+  xy: 2116, 916
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+woman01
+  rotate: false
+  xy: 3156, 372
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+yaschikspatronami
+  rotate: false
+  xy: 3668, 1372
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+
+models2.png
+size: 4096,4096
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Kanyon01
+  rotate: false
+  xy: 4, 2052
+  size: 2040, 2040
+  orig: 2040, 2040
+  offset: 0, 0
+  index: -1
+Podokonnik01
+  rotate: false
+  xy: 4, 4
+  size: 2040, 2040
+  orig: 2040, 2040
+  offset: 0, 0
+  index: -1
+ground
+  rotate: false
+  xy: 2052, 3068
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+kaktus01
+  rotate: false
+  xy: 2052, 2036
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+telega
+  rotate: false
+  xy: 2052, 1004
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+yaschik01
+  rotate: false
+  xy: 3084, 3580
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+yaschik02
+  rotate: false
+  xy: 2052, 484
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+yaschik03
+  rotate: false
+  xy: 3084, 3060
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1

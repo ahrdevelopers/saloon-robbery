@@ -1,0 +1,153 @@
+
+play.png
+size: 4096,2048
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+amazing
+  rotate: false
+  xy: 2726, 1719
+  size: 989, 271
+  orig: 989, 271
+  offset: 0, 0
+  index: -1
+amazing_font
+  rotate: false
+  xy: 4, 309
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+boss
+  rotate: false
+  xy: 732, 1159
+  size: 859, 390
+  orig: 859, 390
+  offset: 0, 0
+  index: -1
+bullets
+  rotate: false
+  xy: 3723, 1619
+  size: 336, 371
+  orig: 336, 371
+  offset: 0, 0
+  index: -1
+charger
+  rotate: false
+  xy: 4, 1557
+  size: 1536, 433
+  orig: 1536, 433
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 1548, 1827
+  size: 1170, 163
+  orig: 1170, 163
+  offset: 0, 0
+  index: -1
+glass
+  rotate: false
+  xy: 4, 829
+  size: 720, 720
+  orig: 720, 720
+  offset: 0, 0
+  index: -1
+great
+  rotate: false
+  xy: 4, 79
+  size: 541, 222
+  orig: 541, 222
+  offset: 0, 0
+  index: -1
+heart
+  rotate: false
+  xy: 1343, 424
+  size: 250, 222
+  orig: 250, 222
+  offset: 0, 0
+  index: -1
+live_minus
+  rotate: false
+  xy: 553, 4
+  size: 291, 297
+  orig: 291, 297
+  offset: 0, 0
+  index: -1
+live_plus
+  rotate: false
+  xy: 852, 4
+  size: 291, 297
+  orig: 291, 297
+  offset: 0, 0
+  index: -1
+lives
+  rotate: false
+  xy: 1599, 1136
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+pause
+  rotate: false
+  xy: 1375, 184
+  size: 233, 232
+  orig: 233, 232
+  offset: 0, 0
+  index: -1
+score
+  rotate: false
+  xy: 2119, 1136
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+score_label
+  rotate: false
+  xy: 524, 309
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+shell
+  rotate: false
+  xy: 1151, 87
+  size: 216, 244
+  orig: 216, 244
+  offset: 0, 0
+  index: -1
+tap
+  rotate: false
+  xy: 1548, 1656
+  size: 1170, 163
+  orig: 1170, 163
+  offset: 0, 0
+  index: -1
+top
+  rotate: false
+  xy: 732, 949
+  size: 837, 202
+  orig: 837, 202
+  offset: 0, 0
+  index: -1
+x2
+  rotate: false
+  xy: 1343, 654
+  size: 277, 287
+  orig: 277, 287
+  offset: 0, 0
+  index: -1
+x3
+  rotate: false
+  xy: 1044, 644
+  size: 291, 297
+  orig: 291, 297
+  offset: 0, 0
+  index: -1
+x4
+  rotate: false
+  xy: 1044, 339
+  size: 291, 297
+  orig: 291, 297
+  offset: 0, 0
+  index: -1

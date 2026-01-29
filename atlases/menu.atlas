@@ -1,0 +1,41 @@
+
+menu.png
+size: 2048,512
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+bottom
+  rotate: false
+  xy: 4, 157
+  size: 1518, 332
+  orig: 1518, 332
+  offset: 0, 0
+  index: -1
+click
+  rotate: false
+  xy: 4, 4
+  size: 809, 145
+  orig: 809, 145
+  offset: 0, 0
+  index: -1
+sound_off
+  rotate: false
+  xy: 1530, 257
+  size: 233, 232
+  orig: 233, 232
+  offset: 0, 0
+  index: -1
+sound_on
+  rotate: false
+  xy: 1771, 257
+  size: 233, 232
+  orig: 233, 232
+  offset: 0, 0
+  index: -1
+tap
+  rotate: false
+  xy: 821, 4
+  size: 809, 145
+  orig: 809, 145
+  offset: 0, 0
+  index: -1

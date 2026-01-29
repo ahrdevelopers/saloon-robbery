@@ -1,0 +1,69 @@
+
+score.png
+size: 2048,2048
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+back
+  rotate: false
+  xy: 4, 739
+  size: 1188, 1260
+  orig: 1188, 1260
+  offset: 0, 0
+  index: -1
+best
+  rotate: false
+  xy: 540, 475
+  size: 512, 256
+  orig: 512, 256
+  offset: 0, 0
+  index: -1
+fade
+  rotate: false
+  xy: 1060, 719
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+menu
+  rotate: false
+  xy: 1200, 1184
+  size: 296, 295
+  orig: 296, 295
+  offset: 0, 0
+  index: -1
+record
+  rotate: false
+  xy: 540, 241
+  size: 281, 226
+  orig: 281, 226
+  offset: 0, 0
+  index: -1
+restart
+  rotate: false
+  xy: 1720, 1704
+  size: 296, 295
+  orig: 296, 295
+  offset: 0, 0
+  index: -1
+score
+  rotate: false
+  xy: 1200, 1487
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 4, 199
+  size: 528, 532
+  orig: 528, 532
+  offset: 0, 0
+  index: -1
+title
+  rotate: false
+  xy: 4, 4
+  size: 460, 187
+  orig: 460, 187
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,111 @@
+
+tutorial.png
+size: 4096,2048
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+avoid
+  rotate: false
+  xy: 1492, 1053
+  size: 731, 145
+  orig: 731, 145
+  offset: 0, 0
+  index: -1
+back
+  rotate: false
+  xy: 4, 24
+  size: 1480, 1986
+  orig: 1480, 1986
+  offset: 0, 0
+  index: -1
+click_continue
+  rotate: false
+  xy: 1492, 1643
+  size: 1268, 145
+  orig: 1268, 145
+  offset: 0, 0
+  index: -1
+click_shoot
+  rotate: false
+  xy: 1492, 1333
+  size: 880, 119
+  orig: 880, 119
+  offset: 0, 0
+  index: -1
+collect
+  rotate: false
+  xy: 2768, 1602
+  size: 488, 142
+  orig: 488, 142
+  offset: 0, 0
+  index: -1
+fade
+  rotate: false
+  xy: 4, 4
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+instruction
+  rotate: false
+  xy: 1492, 1460
+  size: 1158, 175
+  orig: 1158, 175
+  offset: 0, 0
+  index: -1
+lines
+  rotate: false
+  xy: 1492, 1796
+  size: 1319, 214
+  orig: 1319, 214
+  offset: 0, 0
+  index: -1
+menu
+  rotate: false
+  xy: 1492, 717
+  size: 329, 328
+  orig: 329, 328
+  offset: 0, 0
+  index: -1
+reload
+  rotate: false
+  xy: 2819, 1752
+  size: 1226, 105
+  orig: 1226, 105
+  offset: 0, 0
+  index: -1
+restart
+  rotate: false
+  xy: 1492, 381
+  size: 329, 328
+  orig: 329, 328
+  offset: 0, 0
+  index: -1
+sound_off
+  rotate: false
+  xy: 1829, 717
+  size: 329, 328
+  orig: 329, 328
+  offset: 0, 0
+  index: -1
+sound_on
+  rotate: false
+  xy: 1492, 45
+  size: 329, 328
+  orig: 329, 328
+  offset: 0, 0
+  index: -1
+tap_continue
+  rotate: false
+  xy: 2819, 1865
+  size: 1268, 145
+  orig: 1268, 145
+  offset: 0, 0
+  index: -1
+tap_shoot
+  rotate: false
+  xy: 1492, 1206
+  size: 880, 119
+  orig: 880, 119
+  offset: 0, 0
+  index: -1
